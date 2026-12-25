@@ -14,6 +14,7 @@ A collection of first-party [agent skills](https://agentskills.io) by [@long6177
 | [no-more-unknown](skills/no-more-unknown/) | Explains concepts, plans, and code in words you already know — no circular definitions, and a list of the words it left undefined. Invoke as `/no-more-unknown`. |
 | [multi-agent-orchestration](skills/multi-agent-orchestration/) | Acts as the central orchestrator on multi-workstream tasks — delegates independent pieces to native subagents, stays accountable for priorities and the final outcome, and synthesizes one coherent result. |
 | [steering](skills/steering/) | Corrects a drifting agent mid-task — one `/steering` command makes it stop, take the correction as the new direction for the rest of the session, keep what still fits, and drop the old course. |
+| [en-to-zn](skills/EN-to-ZN/) | Translates English into Chinese, keeping key nouns and verbs in English when helpful. Runs only when explicitly invoked with `$en-to-zn` or requested by name. |
 
 ## Install
 
@@ -28,6 +29,7 @@ npx skills add long6177/skills --skill answer-to-md
 npx skills add long6177/skills --skill no-more-unknown
 npx skills add long6177/skills --skill multi-agent-orchestration
 npx skills add long6177/skills --skill steering
+npx skills add long6177/skills --skill en-to-zn
 ```
 
 Only the selected `skills/<name>/` folder is installed into your agent's skills directory — this README and other repo-level files never enter the skill payload. Every skill keeps its own showcase page at `skills/<name>/README.md`.
