@@ -15,7 +15,7 @@ A collection of first-party [agent skills](https://agentskills.io) by [@long6177
 | [multi-agent-orchestration](skills/multi-agent-orchestration/) | Acts as the central orchestrator on multi-workstream tasks — delegates independent pieces to native subagents, stays accountable for priorities and the final outcome, and synthesizes one coherent result. |
 | [steering](skills/steering/) | Corrects a drifting agent mid-task — one `/steering` command makes it stop, take the correction as the new direction for the rest of the session, keep what still fits, and drop the old course. |
 | [en-to-zn](skills/EN-to-ZN/) | Translates English into Chinese, keeping key nouns and verbs in English when helpful. Runs only when explicitly invoked with `$en-to-zn` or requested by name. |
-| [learn-by-slides](skills/learn-by-slides/) | Turns PDF/PPTX slide decks into clear, beginner-friendly Markdown study notes focused on concepts and structure over formulas, orchestrated with `multi-agent-orchestration`. Runs only when explicitly invoked. |
+| [learn-by-slides](skills/learn-by-slides/) | Turns PDF/PPTX slide decks into clear, beginner-friendly Markdown study notes focused on concepts and structure over formulas, orchestrated with `multi-agent-orchestration`. Runs only when explicitly invoked. **Caution:** Processing slide decks may consume a large number of tokens; use this skill with care. |
 
 ## Install
 
